@@ -1,4 +1,4 @@
-@use 'sass:map';
+@use "sass:map";
 
 // ==========================================================================
 //  Variables
@@ -16,8 +16,8 @@ $color-tag-skill: #b47b12;
 $color-tag-job: #a71106;
 
 // フォント
-$font-base: 'Noto Sans JP', sans-serif;
-$font-en: 'Alfa Slab One', serif;
+$font-base: "Noto Sans JP", sans-serif;
+$font-en: "Alfa Slab One", serif;
 
 // ブレークポイント（max-width）
 $breakpoints: (
@@ -119,12 +119,12 @@ img {
     }
 
     &::after {
-      content: '>';
+      content: ">";
       margin-left: 15px;
     }
 
     &:last-child::after {
-      content: '';
+      content: "";
     }
   }
 }
@@ -177,7 +177,7 @@ h2 {
   border-bottom: 3px solid $color-primary;
 
   &::before {
-    content: '';
+    content: "";
     display: inline-block;
     width: 10px;
     height: 3px;
@@ -291,7 +291,7 @@ header {
 
   // 縦線（SPでは横線・右側）
   &::after {
-    content: '';
+    content: "";
     width: 1px;
     height: clamp(10px, 8vh, 24px);
     background-color: $color-white;
@@ -314,7 +314,7 @@ header {
   &::before {
     @include mq {
       display: block;
-      content: '';
+      content: "";
       width: 5vh;
       height: 1px;
       background-color: $color-light;
@@ -782,7 +782,7 @@ main {
         width: 250px;
 
         &.required::after {
-          content: '必須';
+          content: "必須";
           color: $color-white;
           font-size: 14px;
           margin-left: 5px;
@@ -799,7 +799,7 @@ main {
         vertical-align: top;
       }
 
-      input:not([type='submit']),
+      input:not([type="submit"]),
       textarea {
         width: 100%;
         max-width: 600px;
@@ -808,7 +808,7 @@ main {
       }
 
       // 送信ボタン
-      input[type='submit'] {
+      input[type="submit"] {
         width: 100%;
         max-width: 600px;
         padding: 10px;
@@ -817,7 +817,7 @@ main {
         color: $color-white;
         border-radius: 5px;
         border: none;
-        background-image: url('../img/ico_mail_light.png');
+        background-image: url("../img/ico_mail_light.png");
         background-repeat: no-repeat;
         background-position: left calc(50% - 42px) top calc(50% - 1px);
         background-size: 30px;
@@ -825,7 +825,7 @@ main {
 
         @include hover {
           &:hover {
-            background-image: url('../img/ico_mail.png');
+            background-image: url("../img/ico_mail.png");
             background-color: $color-light;
             color: $color-text;
             border: 1px solid $color-text;
@@ -844,7 +844,7 @@ main {
         font-size: 16px;
       }
 
-      input[type='checkbox'] {
+      input[type="checkbox"] {
         width: 30px;
         height: 30px;
         border-radius: 5px;
@@ -860,11 +860,9 @@ main {
         line-height: 1.5;
         font-size: 23px;
         margin-bottom: 20px;
-
         a {
           text-decoration: underline;
         }
-
         .wpcf7-list-item {
           display: inline-block;
           margin: 0;
@@ -889,54 +887,82 @@ main {
       margin-bottom: 300px;
 
       .work {
-        width: calc(100% / 3 - 80px);
+        width: 100%;
         position: relative;
         z-index: 9999;
-        margin-bottom: 20px;
+        margin-bottom: 30px;
+        padding-bottom: 50px;
         display: flex;
-        -webkit-box-orient: vertical;
-        -webkit-box-direction: normal;
-        -ms-flex-direction: column;
         flex-direction: column;
-
-        @include mq(wide) {
-          width: calc(50% - 80px);
-        }
-
-        @include mq(pc) {
-          width: 100%;
-        }
-
+        border-bottom: 2px solid $color-primary;
         .work-inner {
           -webkit-transition: 0.5s;
           transition: 0.5s;
           display: flex;
-          -webkit-box-orient: vertical;
-          -webkit-box-direction: normal;
-          -ms-flex-direction: column;
-          flex-direction: column;
-          height: 100%;
+          @include mq(pc) {
+            display: block;
+          }
         }
-
         .work-img {
-          // border: 2px solid $color-primary;
+          width: 30%;
+          @include mq(pc) {
+            width: 100%;
+            margin-bottom: 50px;
+          }
         }
-
+        .work-txt {
+          width: 70%;
+          padding-left: 50px;
+          @include mq(pc) {
+            width: 100%;
+            padding-left: 0;
+          }
+          .work-info-detail {
+            margin-top: 20px;
+            .inner {
+              margin-bottom: 4px;
+              display: flex;
+              line-height: 1.4;
+              @include mq(pc) {
+                flex-direction: column;
+              }
+              h4 {
+                padding-top: 3px;
+                font-size: 17px;
+              }
+              li {
+                display: inline-block;
+                font-size: 17px;
+                list-style-type: none;
+                padding: 3px;
+                margin-right: 5px;
+                @include mq(wide) {
+                  display: list-item;
+                }
+                @include mq(pc) {
+                  display: inline-block;
+                }
+                @include mq(tab) {
+                  display: list-item;
+                }
+                i {
+                  margin-right: 2px;
+                }
+              }
+            }
+          }
+        }
         @include hover {
           &:hover {
             .work-inner {
               -webkit-transform: translate(12px, 12px);
               transform: translate(12px, 12px);
             }
-
-            .work-img {
-              // border: 2px solid #0f225a;
-            }
           }
         }
 
         &::after {
-          content: '';
+          content: "";
           display: block;
           z-index: -1;
           position: absolute;
@@ -944,73 +970,6 @@ main {
           bottom: -12px;
           width: 100%;
           height: 100%;
-          // background-color: #0f225a;
-        }
-
-        .work-info {
-          -webkit-box-flex: 1;
-          -ms-flex: 1;
-          flex: 1;
-          display: flex;
-          -webkit-box-orient: vertical;
-          -webkit-box-direction: normal;
-          -ms-flex-direction: column;
-          flex-direction: column;
-
-          h4 {
-            padding: 10px;
-            font-size: 20px;
-            background-color: $color-primary;
-            color: $color-white;
-          }
-
-          .work-info-detail {
-            background-color: $color-white;
-            padding: 10px;
-            border: 2px solid $color-primary;
-            -webkit-box-flex: 1;
-            -ms-flex: 1;
-            flex: 1;
-            // display: flex;
-            -webkit-box-orient: vertical;
-            -webkit-box-direction: normal;
-            -ms-flex-direction: column;
-            flex-direction: column;
-
-            // タグ
-            .work-info-tags {
-              display: flex;
-              -ms-flex-wrap: wrap;
-              flex-wrap: wrap;
-              gap: 10px;
-              margin-top: auto;
-              padding-top: 10px;
-
-              li.work-type {
-                background-color: $color-primary;
-                color: $color-white;
-                padding: 5px 10px;
-                border-radius: 5px;
-                font-size: 12px;
-              }
-
-              li.work-skill {
-                background-color: $color-tag-skill;
-                color: $color-white;
-                padding: 5px 10px;
-                border-radius: 5px;
-                font-size: 12px;
-              }
-
-              li.work-job {
-                background-color: $color-tag-job;
-                color: $color-white;
-                padding: 5px 10px;
-                border-radius: 5px;
-                font-size: 12px;
-              }
-            }
-          }
         }
       }
     }
@@ -1185,13 +1144,13 @@ main {
 
   @include mq(tab) {
     .panel-contact .contact-table-form {
-      input:not([type='submit']),
+      input:not([type="submit"]),
       textarea {
         width: 100%;
         max-width: 100%;
       }
 
-      input[type='checkbox'] {
+      input[type="checkbox"] {
         width: 30px;
         height: 30px;
       }
