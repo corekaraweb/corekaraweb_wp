@@ -6,6 +6,8 @@
       <li><a id="works" href="<?php echo home_url(); ?>/works/">Works</a></li>
       <li><a id="contact" href="<?php echo home_url(); ?>/contact/">Contact</a></li>
       <li><a id="news" href="<?php echo home_url(); ?>/news/">News</a></li>
+      <li><a id="qiita" href="https://qiita.com/corekaraweb">Qiita</a></li>
+      <li><a id="zenn" href="https://zenn.dev/corekaraweb">Zenn</a></li>
       <li><a id="github" href="https://github.com/corekaraweb">GitHub</a></li>
     </ul>
     <div class="social-navi">
@@ -17,7 +19,7 @@
           <a href="https://www.instagram.com/corekaraweb/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
         </li>
         <li>
-          <a href="https://www.facebook.com/corekaraweb" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://www.facebook.com/hideki.d.murakami" target="_blank"><i class="fa-brands fa-facebook"></i></a>
         </li>
       </ul>
     </div>
