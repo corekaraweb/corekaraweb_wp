@@ -1,4 +1,4 @@
-@use "sass:map";
+@use 'sass:map';
 
 // ==========================================================================
 //  Variables
@@ -16,8 +16,8 @@ $color-tag-skill: #b47b12;
 $color-tag-job: #a71106;
 
 // フォント
-$font-base: "Noto Sans JP", sans-serif;
-$font-en: "Alfa Slab One", serif;
+$font-base: 'Noto Sans JP', sans-serif;
+$font-en: 'Alfa Slab One', serif;
 
 // ブレークポイント（max-width）
 $breakpoints: (
@@ -119,12 +119,12 @@ img {
     }
 
     &::after {
-      content: ">";
+      content: '>';
       margin-left: 15px;
     }
 
     &:last-child::after {
-      content: "";
+      content: '';
     }
   }
 }
@@ -177,7 +177,7 @@ h2 {
   border-bottom: 3px solid $color-primary;
 
   &::before {
-    content: "";
+    content: '';
     display: inline-block;
     width: 10px;
     height: 3px;
@@ -291,7 +291,7 @@ header {
 
   // 縦線（SPでは横線・右側）
   &::after {
-    content: "";
+    content: '';
     width: 1px;
     height: clamp(10px, 8vh, 24px);
     background-color: $color-white;
@@ -314,7 +314,7 @@ header {
   &::before {
     @include mq {
       display: block;
-      content: "";
+      content: '';
       width: 5vh;
       height: 1px;
       background-color: $color-light;
@@ -782,7 +782,7 @@ main {
         width: 250px;
 
         &.required::after {
-          content: "必須";
+          content: '必須';
           color: $color-white;
           font-size: 14px;
           margin-left: 5px;
@@ -799,7 +799,7 @@ main {
         vertical-align: top;
       }
 
-      input:not([type="submit"]),
+      input:not([type='submit']),
       textarea {
         width: 100%;
         max-width: 600px;
@@ -808,7 +808,7 @@ main {
       }
 
       // 送信ボタン
-      input[type="submit"] {
+      input[type='submit'] {
         width: 100%;
         max-width: 600px;
         padding: 10px;
@@ -817,7 +817,7 @@ main {
         color: $color-white;
         border-radius: 5px;
         border: none;
-        background-image: url("../img/ico_mail_light.png");
+        background-image: url('../img/ico_mail_light.png');
         background-repeat: no-repeat;
         background-position: left calc(50% - 42px) top calc(50% - 1px);
         background-size: 30px;
@@ -825,7 +825,7 @@ main {
 
         @include hover {
           &:hover {
-            background-image: url("../img/ico_mail.png");
+            background-image: url('../img/ico_mail.png');
             background-color: $color-light;
             color: $color-text;
             border: 1px solid $color-text;
@@ -844,7 +844,7 @@ main {
         font-size: 16px;
       }
 
-      input[type="checkbox"] {
+      input[type='checkbox'] {
         width: 30px;
         height: 30px;
         border-radius: 5px;
@@ -962,7 +962,7 @@ main {
         }
 
         &::after {
-          content: "";
+          content: '';
           display: block;
           z-index: -1;
           position: absolute;
@@ -1144,13 +1144,13 @@ main {
 
   @include mq(tab) {
     .panel-contact .contact-table-form {
-      input:not([type="submit"]),
+      input:not([type='submit']),
       textarea {
         width: 100%;
         max-width: 100%;
       }
 
-      input[type="checkbox"] {
+      input[type='checkbox'] {
         width: 30px;
         height: 30px;
       }
@@ -1176,7 +1176,7 @@ footer {
   }
 
   .footer-navi-list li {
-    margin: 30px 0;
+    margin: 25px 0;
 
     &:first-child {
       margin-top: 0;
@@ -1186,6 +1186,22 @@ footer {
       color: $color-light;
       font-size: 20px;
       letter-spacing: 3px;
+      position: relative;
+      &::before {
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        content: '';
+        display: inline-block;
+        width: 0px;
+        height: 3px;
+        background-color: $color-table-head;
+        transition: 0.3s;
+      }
+      &:hover::before {
+        background-color: green;
+        width: 100%;
+      }
     }
   }
 
@@ -1266,7 +1282,7 @@ footer {
         a {
           font-size: 15px;
           display: inline-block;
-          padding: 12px;
+          padding: 22px 12px 0px 12px;
         }
       }
     }
