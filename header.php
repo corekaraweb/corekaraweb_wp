@@ -16,14 +16,14 @@
     href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=M+PLUS+Code+Latin:wght@100..700&family=Noto+Sans+JP:wght@100..900&family=Zen+Kaku+Gothic+New&family=Zen+Maru+Gothic&display=swap"
     rel="stylesheet" />
   <?php wp_head(); ?>
-  <script async src="https://corekara-web.net/cgi-bin/lunalys3/analyzer/tracker.js" id="lunalys" data-site="1"></script>
+  <script async src="/cgi-bin/lunalys3/analyzer/tracker.js" id="lunalys" data-site="1"></script>
 </head>
 
 <body <?php body_class(); ?>>
   <div class="container">
     <header>
       <div class="header-logo">
-        <a class="header-logo-link" href="<?php echo home_url(); ?>">
+        <a class="header-logo-link" href="<?php echo esc_url(home_url()); ?>">
           <h1 class="header-logo-text">コレカラウェブ</h1>
         </a>
       </div>
