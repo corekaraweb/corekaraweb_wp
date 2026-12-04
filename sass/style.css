@@ -338,7 +338,7 @@ main .panel-about .history-table {
   font-size: 17px;
 }
 main .panel-about .history-table tr {
-  border-bottom: 10px solid #fff;
+  border-bottom: 10px solid #fffcfc;
 }
 main .panel-about .history-table th {
   width: 100px;
