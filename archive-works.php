@@ -37,6 +37,7 @@
                             }
                           }
                           ?>
+                        </ul>
                       </div>
                       <div class="inner">
                         <h4>【担当範囲】</h4>
@@ -49,6 +50,7 @@
                             }
                           }
                           ?>
+                        </ul>
                       </div>
                       <div class="inner">
                         <h4>【使用技術】</h4>
@@ -60,8 +62,8 @@
                               echo '<li class="work-skill tag ' . $work_skill->slug . '"><i class="fa-solid fa-hashtag"></i> '  . $work_skill->name . '</li>';
                             }
                           }
-                          echo '</ul>';
                           ?>
+                        </ul>
                       </div>
                     </div>
                   </div>
