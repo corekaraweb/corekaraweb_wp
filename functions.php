@@ -50,7 +50,7 @@ add_shortcode('temp_url', 'sc_temp_url');
 function add_link_files()
 {
   wp_enqueue_style('reset-style', get_stylesheet_directory_uri() . '/css/reset.css', array(), filemtime(get_template_directory() . '/css/reset.css'));
-  wp_enqueue_style('my-style', get_stylesheet_directory_uri() . '/sass/style.css', array(), filemtime(get_template_directory() . '/css/style.css'));
+  wp_enqueue_style('my-style', get_stylesheet_directory_uri() . '/sass/style.css', array(), filemtime(get_template_directory() . '/sass/style.css'));
   // wp_enqueue_style('my-style-wp', get_stylesheet_directory_uri() . '/css/style-wp.css', array(), filemtime(get_template_directory() . '/css/style-wp.css'));
   // wp_enqueue_script('js-yuubinbangou', 'https://yubinbango.github.io/yubinbango/yubinbango.js', array(), '1.0.0', true);
   wp_enqueue_script('my-script', get_template_directory_uri() . '/js/script.js', array(), filemtime(get_template_directory() . '/js/script.js'), true);
