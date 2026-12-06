@@ -1,5 +1,20 @@
 <?php
 
+// テーマセットアップ
+function mytheme_setup()
+{
+  // アイキャッチ画像を利用できるようにする
+  add_theme_support('post-thumbnails');
+
+  // カスタムHTMLブロックでショートコード実行
+  add_filter('widget_text', 'do_shortcode');
+
+  // 埋め込みコンテンツのレスポンシブ対応
+  add_theme_support('responsive-embeds');
+}
+add_action('after_setup_theme', 'mytheme_setup');
+
+
 // カスタム投稿「works」のアーカイブページのメタディスクリプションを設定
 add_filter('ssp_output_description', 'my_custom_meta_description');
 function my_custom_meta_description($description)
@@ -10,14 +25,7 @@ function my_custom_meta_description($description)
   return $description;
 }
 
-// アイキャッチ画像を利用できるようにする
-add_theme_support('post-thumbnails');
-
-// カスタムHTMLブロックでショートコード実行
-add_filter('widget_text', 'do_shortcode');
-
 // body タグの class 属性に自ページと親ページのスラッグを追加
-// https://webdesign.gluttons.cloud/body%E3%82%BF%E3%82%B0%E3%81%AB%E8%87%AA%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%A8%E8%A6%AA%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E3%82%B9%E3%83%A9%E3%83%83%E3%82%B0%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%97/
 function pagename_class($classes = '')
 {
   if (is_page()) {
@@ -32,8 +40,7 @@ function pagename_class($classes = '')
 add_filter('body_class', 'pagename_class');
 
 // トップページURLを取得するショートコード
-// https://analyzegear.co.jp/blog/1567
-function sc_home_url($atts)
+function sc_home_url()
 {
   return home_url();
 }
@@ -59,7 +66,6 @@ function add_link_files()
 add_action('wp_enqueue_scripts', 'add_link_files');
 
 // WordPress管理画面のカスタム投稿タイプ一覧：●●●のテーブルヘッダーに新しい列を追加 =========================================
-// https://irodori-design-web.com/blog/blog-711/
 function add_featured_image_column_to_custom_posts($columns)
 {
   $columns['featured_image'] = __('アイキャッチ画像');
@@ -68,7 +74,6 @@ function add_featured_image_column_to_custom_posts($columns)
 add_filter('manage_works_posts_columns', 'add_featured_image_column_to_custom_posts');
 
 // 各投稿記事にアイキャッチ画像を表示する
-// https://irodori-design-web.com/blog/blog-711/
 function show_featured_image_column_in_custom_posts($column_name, $post_id)
 {
   if ('featured_image' === $column_name) {
