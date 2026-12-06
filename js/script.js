@@ -1,18 +1,4 @@
-// フッターナビゲーションのクリックイベント
-// const footerLinks = document.querySelectorAll(".footer-navi-list li a");
-// if (footerLinks !== null) {
-//   footerLinks.forEach((link) => {
-//     link.addEventListener("click", function () {
-//       const id = this.getAttribute("id");
-//       document.querySelectorAll(".panel").forEach((panel) => {
-//         panel.style.display = "none";
-//       });
-//       document.querySelector(".panel-" + id).style.display = "block";
-//     });
-//   });
-// }
-
-// トップに戻るボタンのクリックイベント
+// トップに戻るボタン
 const totopButton = document.getElementById("totop");
 if (totopButton !== null) {
   totopButton.addEventListener("click", function (e) {
@@ -28,10 +14,11 @@ if (totopButton !== null) {
         top: 0,
         behavior: "smooth",
       });
+      sass;
     }
   });
 }
-// JavaScriptイベント
+// ページスクロール
 window.addEventListener("scroll", function () {
   const scrollTopBtn = document.getElementById("totop");
   if (scrollTopBtn === null) {
@@ -50,12 +37,14 @@ window.addEventListener("scroll", function () {
     scrollTopBtn.style.bottom = "30px";
   }
 });
+// リサイズ
 window.addEventListener("resize", function () {
   const totopButton = document.getElementById("totop");
   if (window.innerWidth >= 820) {
     totopButton.style.display = "block";
   }
 });
+// ページロード
 document.addEventListener("DOMContentLoaded", function () {
   const fadeInOut = function (element) {
     const children = element.children;
@@ -122,23 +111,3 @@ document.addEventListener("DOMContentLoaded", function () {
     fadeInOut(document.querySelector(".fade-img-list"));
   }
 });
-// window.addEventListener("pageshow", function (event) {
-//   if (event.persisted) {
-//     // bfcacheから復元された場合
-//     const panelFv = document.querySelector(".panel-fv");
-//     if (panelFv) {
-//       panelFv.style.display = "block";
-//     }
-//     // 他のパネルを非表示にする（初期状態を再現）
-//     // document.querySelectorAll(".panel:not(.panel-fv)").forEach((panel) => {
-//     //   panel.style.display = "none";
-//     // });
-
-//     // もし Slick Carousel や他のスライダーを .fade-img-list などで
-//     // 使用している場合、ここで再描画やリフレッシュ処理が必要になることがあります。
-//     // 例:
-//     // if (typeof $ !== 'undefined' && $('.fade-img-list').length && typeof $('.fade-img-list').slick === 'function') {
-//     //   $('.fade-img-list').slick('setPosition');
-//     // }
-//   }
-// });
