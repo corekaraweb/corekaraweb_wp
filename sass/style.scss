@@ -225,8 +225,8 @@ h3 {
 .sp-navi-button {
   position: fixed;
   z-index: 99999;
-  right: 20px;
-  top: 15px;
+  right: 10px;
+  top: 10px;
   background-color: #597bec;
   padding: 0 10px;
   display: none;
@@ -258,8 +258,8 @@ h3 {
   height: 0svh;
   z-index: 9999;
   background-color: $color-primary;
-  overflow-y: scroll;
   transition: height 0.4s;
+  overflow: hidden;
   &.active {
     height: 100svh;
   }
@@ -514,7 +514,7 @@ main {
     position: absolute;
     left: 30px;
     bottom: 30px;
-    z-index: 9999;
+    z-index: 999;
 
     .copy {
       display: block;
