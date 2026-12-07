@@ -6,20 +6,25 @@
       <li><a id="works" href="<?php echo home_url(); ?>/works/">Works</a></li>
       <li><a id="contact" href="<?php echo home_url(); ?>/contact/">Contact</a></li>
       <li><a id="news" href="<?php echo home_url(); ?>/news/">News</a></li>
-      <li><a id="qiita" href="https://qiita.com/corekaraweb">Qiita</a></li>
-      <li><a id="zenn" href="https://zenn.dev/corekaraweb">Zenn</a></li>
-      <li><a id="github" href="https://github.com/corekaraweb">GitHub</a></li>
     </ul>
     <div class="social-navi">
       <ul class="social-navi-list">
-        <li>
-          <a href="https://x.com/corekaraweb" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+        <li> <a href="https://x.com/corekaraweb" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
         </li>
         <li>
           <a href="https://www.instagram.com/corekaraweb/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
         </li>
         <li>
           <a href="https://www.facebook.com/hideki.d.murakami" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+        </li>
+        <li>
+          <a href="https://github.com/corekaraweb" target="_blank"><i class="fa-brands fa-github"></i></a>
+        </li>
+        <li>
+          <a href="https://zenn.dev/corekaraweb" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/logo-only.svg"></a>
+        </li>
+        <li>
+          <a href="https://qiita.com/corekaraweb" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/qiita-white-icon.png"></a>
         </li>
       </ul>
     </div>

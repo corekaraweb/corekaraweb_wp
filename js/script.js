@@ -1,3 +1,10 @@
+const spNaviButton = document.querySelector(".sp-navi-button");
+spNaviButton.addEventListener("click", () => {
+  const spNavi = document.querySelector(".sp-navi");
+  spNavi.classList.toggle("active");
+  spNaviButton.classList.toggle("active");
+});
+
 // トップに戻るボタン
 const totopButton = document.getElementById("totop");
 if (totopButton !== null) {
