@@ -30,17 +30,46 @@
                   </a>
                 </div>
               <?php endif; ?>
-              <div class="txt-blox">
+              <div class="txt-box">
+                <h3>制作分野</h3>
+                <?php
+                $work_type = get_the_terms(get_the_ID(), 'work-type');
+                echo '<ul class="tags">';
+                if ($work_type && !is_wp_error($work_type)) {
+                  foreach ($work_type as $work_type) {
+                    echo '<li class="work-type tag ' . $work_type->slug . '"><i class="fa-solid fa-square-check"></i> '  . $work_type->name . '</li>';
+                  }
+                }
+                ?>
+                </ul>
                 <h3>担当範囲</h3>
-                <p><?php echo get_field('tantou'); ?></p>
+                <ul class="tags">
+                  <?php
+                  $work_job = get_the_terms(get_the_ID(), 'work-job');
+                  if ($work_job && !is_wp_error($work_job)) {
+                    foreach ($work_job as $work_job) {
+                      echo '<li class="work-job tag ' . $work_job->slug . '"><i class="fa-solid fa-gear"></i> '  . $work_job->name . '</li>';
+                    }
+                  }
+                  ?>
+                </ul>
                 <h3>制作概要</h3>
                 <p><?php echo get_field('outline'); ?></p>
                 <h3>工夫したところ</h3>
                 <p><?php echo get_field('kuhuu'); ?></p>
                 <h3>制作期間</h3>
                 <p><?php echo get_field('period'); ?></p>
-                <h3>使用ツール・技術</h3>
-                <p><?php echo get_field('toolskill'); ?></p>
+                <h3>使用技術</h3>
+                <ul class="tags">
+                  <?php
+                  $work_skills = get_the_terms(get_the_ID(), 'work-skills');
+                  if ($work_skills && !is_wp_error($work_skills)) {
+                    foreach ($work_skills as $work_skill) {
+                      echo '<li class="work-skill tag ' . $work_skill->slug . '"><i class="fa-solid fa-hashtag"></i> '  . $work_skill->name . '</li>';
+                    }
+                  }
+                  ?>
+                </ul>
               </div>
             </div>
           </div>
