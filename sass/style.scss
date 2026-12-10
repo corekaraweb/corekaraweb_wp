@@ -1,4 +1,4 @@
-@use "sass:map";
+@use 'sass:map';
 
 // ==========================================================================
 //  Variables
@@ -16,8 +16,9 @@ $color-tag-skill: #b47b12;
 $color-tag-job: #a71106;
 
 // フォント
-$font-base: "Noto Sans JP", sans-serif;
-$font-en: "Alfa Slab One", serif;
+$font-base: 'Noto Sans JP', sans-serif;
+// $font-en: 'Alfa Slab One', serif;
+$font-en: 'Racing Sans One', serif;
 
 // ブレークポイント（max-width）
 $breakpoints: (
@@ -86,6 +87,7 @@ img {
     line-height: 1.8;
     font-size: 17px;
     margin-bottom: 30px;
+    text-align: justify;
   }
 
   ul {
@@ -119,12 +121,12 @@ img {
     }
 
     &::after {
-      content: ">";
+      content: '>';
       margin-left: 15px;
     }
 
     &:last-child::after {
-      content: "";
+      content: '';
     }
   }
 }
@@ -177,7 +179,7 @@ h2 {
   border-bottom: 3px solid $color-primary;
 
   &::before {
-    content: "";
+    content: '';
     display: inline-block;
     width: 10px;
     height: 3px;
@@ -282,7 +284,7 @@ h3 {
         position: absolute;
         left: 0;
         bottom: -6px;
-        content: "";
+        content: '';
         display: inline-block;
         width: 0px;
         height: 3px;
@@ -364,7 +366,7 @@ header {
 
   // 縦線（SPでは横線・右側）
   &::after {
-    content: "";
+    content: '';
     width: 1px;
     height: clamp(10px, 8vh, 24px);
     background-color: $color-white;
@@ -387,7 +389,7 @@ header {
   &::before {
     @include mq {
       display: block;
-      content: "";
+      content: '';
       width: 5vh;
       height: 1px;
       background-color: $color-light;
@@ -464,7 +466,28 @@ main {
     height: 100svh;
     overflow-y: hidden;
     padding: 0;
-
+    // infoバー
+    .infobar {
+      position: absolute;
+      left: 20px;
+      right: 10px;
+      top: 20px;
+      width: fit-content;
+      padding: 10px;
+      border-radius: 6px;
+      background-color: rgba(19, 62, 179, 0.9);
+      z-index: 1000;
+      p {
+        font-size: 16px;
+        font-weight: bold;
+        letter-spacing: 3px;
+        color: #fff;
+        a {
+          color: #fff;
+          text-decoration: underline;
+        }
+      }
+    }
     // プログレスバー
     .fade-progress {
       position: absolute;
@@ -519,15 +542,15 @@ main {
     .copy {
       display: block;
       width: fit-content;
-      margin-top: 17px;
-      padding: 10px 10px 5px;
-      background-color: rgba(215, 215, 215, 0.5);
-      -webkit-text-stroke-width: 1px;
-      -webkit-text-stroke-color: $color-white;
-      color: $color-text;
-      line-height: 1.15;
+      margin-top: 0px;
+      padding: 0px 10px 5px;
+      -webkit-text-stroke-width: 0.03em;
+      -webkit-text-stroke-color: #fff;
+      color: #242424;
+      text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.8);
+      line-height: 1;
       letter-spacing: 3px;
-      font-size: clamp(10px, 5.8vw, 70px);
+      font-size: clamp(10px, 6vw, 120px);
       font-weight: bolder;
       font-family: $font-en;
     }
@@ -695,6 +718,7 @@ main {
   //  News
   // ------------------------------------------------------------------------
   .panel-news {
+    min-height: 100svh;
     .news-box {
       padding-top: 30px;
     }
@@ -859,7 +883,7 @@ main {
         width: 250px;
 
         &.required::after {
-          content: "必須";
+          content: '必須';
           color: $color-white;
           font-size: 14px;
           margin-left: 5px;
@@ -876,7 +900,7 @@ main {
         vertical-align: top;
       }
 
-      input:not([type="submit"]),
+      input:not([type='submit']),
       textarea {
         width: 100%;
         max-width: 600px;
@@ -885,7 +909,7 @@ main {
       }
 
       // 送信ボタン
-      input[type="submit"] {
+      input[type='submit'] {
         width: 100%;
         max-width: 600px;
         padding: 10px;
@@ -894,7 +918,7 @@ main {
         color: $color-white;
         border-radius: 5px;
         border: none;
-        background-image: url("../img/ico_mail_light.png");
+        background-image: url('../img/ico_mail_light.png');
         background-repeat: no-repeat;
         background-position: left calc(50% - 42px) top calc(50% - 1px);
         background-size: 30px;
@@ -902,7 +926,7 @@ main {
 
         @include hover {
           &:hover {
-            background-image: url("../img/ico_mail.png");
+            background-image: url('../img/ico_mail.png');
             background-color: $color-light;
             color: $color-text;
             border: 1px solid $color-text;
@@ -921,7 +945,7 @@ main {
         font-size: 16px;
       }
 
-      input[type="checkbox"] {
+      input[type='checkbox'] {
         width: 30px;
         height: 30px;
         border-radius: 5px;
@@ -1220,13 +1244,13 @@ main {
 
   @include mq(tab) {
     .panel-contact .contact-table-form {
-      input:not([type="submit"]),
+      input:not([type='submit']),
       textarea {
         width: 100%;
         max-width: 100%;
       }
 
-      input[type="checkbox"] {
+      input[type='checkbox'] {
         width: 30px;
         height: 30px;
       }
@@ -1292,7 +1316,7 @@ footer {
         position: absolute;
         left: 0;
         bottom: -6px;
-        content: "";
+        content: '';
         display: inline-block;
         width: 0px;
         height: 3px;
