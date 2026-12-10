@@ -37,7 +37,7 @@
                 echo '<ul class="tags">';
                 if ($work_type && !is_wp_error($work_type)) {
                   foreach ($work_type as $work_type) {
-                    echo '<li class="work-type tag ' . $work_type->slug . '"><i class="fa-solid fa-square-check"></i> '  . $work_type->name . '</li>';
+                    echo '<li class="work-type tag ' . $work_type->slug . '"><i class="fa-solid fa-square-check"></i>'  . $work_type->name . '</li>';
                   }
                 }
                 ?>
@@ -48,7 +48,7 @@
                   $work_job = get_the_terms(get_the_ID(), 'work-job');
                   if ($work_job && !is_wp_error($work_job)) {
                     foreach ($work_job as $work_job) {
-                      echo '<li class="work-job tag ' . $work_job->slug . '"><i class="fa-solid fa-gear"></i> '  . $work_job->name . '</li>';
+                      echo '<li class="work-job tag ' . $work_job->slug . '"><i class="fa-solid fa-gear"></i>'  . $work_job->name . '</li>';
                     }
                   }
                   ?>
@@ -65,7 +65,7 @@
                   $work_skills = get_the_terms(get_the_ID(), 'work-skills');
                   if ($work_skills && !is_wp_error($work_skills)) {
                     foreach ($work_skills as $work_skill) {
-                      echo '<li class="work-skill tag ' . $work_skill->slug . '"><i class="fa-solid fa-hashtag"></i> '  . $work_skill->name . '</li>';
+                      echo '<li class="work-skill tag ' . $work_skill->slug . '"><i class="fa-solid fa-hashtag"></i>'  . $work_skill->name . '</li>';
                     }
                   }
                   ?>
