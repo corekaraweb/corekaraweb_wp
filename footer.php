@@ -4,8 +4,9 @@
       <li><a id="about" href="<?php echo home_url(); ?>/about/">About</a></li>
       <li><a id="service" href="<?php echo home_url(); ?>/service/">Service</a></li>
       <li><a id="works" href="<?php echo home_url(); ?>/works/">Works</a></li>
-      <li><a id="contact" href="<?php echo home_url(); ?>/contact/">Contact</a></li>
       <li><a id="news" href="<?php echo home_url(); ?>/news/">News</a></li>
+      <li><a id="contact" href="<?php echo home_url(); ?>/contact/">Contact</a></li>
+      <li><a id="contact" href="<?php echo home_url(); ?>/Privacy/">Privacy</a></li>
     </ul>
     <div class="social-navi">
       <ul class="social-navi-list">
