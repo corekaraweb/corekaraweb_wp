@@ -31,7 +31,7 @@
         <div class="panel-fv-txt">
           <p class="copy">Boost Your</p>
           <p class="copy">Business with</p>
-          <p class="copy">Code</p>
+          <p class="copy">Web</p>
         </div>
         <div class="fade-progress"><span></span></div>
       </div>
