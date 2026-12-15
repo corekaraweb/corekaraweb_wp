@@ -775,7 +775,7 @@ main .panel-contact .contact-table-form .send-button-privacy .wpcf7-list-item .w
 main .panel-works .works-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 80px;
+  gap: 0;
   margin-bottom: 300px;
 }
 main .panel-works .works-list .work {
@@ -790,6 +790,7 @@ main .panel-works .works-list .work {
 main .panel-works .works-list .work .work-inner {
   transition: 0.5s;
   display: flex;
+  padding: 20px;
 }
 @media (max-width: 1200px) {
   main .panel-works .works-list .work .work-inner {
@@ -807,12 +808,13 @@ main .panel-works .works-list .work .work-img {
 }
 main .panel-works .works-list .work .work-txt {
   width: 70%;
-  padding-left: 50px;
+  position: relative;
+  padding: 0 0 70px 50px;
 }
 @media (max-width: 1200px) {
   main .panel-works .works-list .work .work-txt {
     width: 100%;
-    padding-left: 0;
+    padding: 0 0 70px 0;
   }
 }
 main .panel-works .works-list .work .work-txt .work-info-detail {
@@ -857,9 +859,36 @@ main .panel-works .works-list .work .work-txt .work-info-detail .inner li {
 main .panel-works .works-list .work .work-txt .work-info-detail .inner li i {
   margin-right: 2px;
 }
+main .panel-works .works-list .work .work-to-detail {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+main .panel-works .works-list .work .work-to-detail p {
+  width: -moz-fit-content;
+  width: fit-content;
+  background-color: #1132a0;
+  color: #fff;
+  text-decoration: underline;
+  font-size: 16px;
+  padding: 8px 10px 10px 20px;
+}
+main .panel-works .works-list .work .work-to-detail::after {
+  content: " ";
+  display: block;
+  background-color: #1132a0;
+  width: 20px;
+  height: 42px;
+  position: relative;
+  left: -1px;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
 @media (any-hover: hover) {
   main .panel-works .works-list .work:hover .work-inner {
     transform: translate(12px, 12px);
+    background-color: rgba(57, 57, 211, 0.1);
+    border-radius: 16px;
   }
 }
 @media (max-width: 820px) {
