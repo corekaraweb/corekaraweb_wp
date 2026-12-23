@@ -833,6 +833,10 @@ main .panel-works .works-list .work .work-txt .work-info-detail .inner {
 main .panel-works .works-list .work .work-txt .work-info-detail .inner h4 {
   padding-top: 3px;
   font-size: 17px;
+  width: 110px;
+}
+main .panel-works .works-list .work .work-txt .work-info-detail .inner ul {
+  flex: 1;
 }
 main .panel-works .works-list .work .work-txt .work-info-detail .inner li {
   display: inline-block;
