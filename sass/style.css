@@ -1118,7 +1118,8 @@ footer .social-navi {
   }
   footer .footer-navi-list li {
     margin: 0 15px;
-    width: 90px;
+    width: -moz-fit-content;
+    width: fit-content;
     text-align: center;
   }
   footer .footer-navi-list li:first-child {
