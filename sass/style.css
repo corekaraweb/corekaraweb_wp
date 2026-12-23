@@ -26,10 +26,19 @@ img {
 .txt-box ul {
   margin-bottom: 30px;
 }
-.txt-box li {
+.txt-box ul li {
   line-height: 1.8;
   font-size: 17px;
   list-style-type: circle;
+  margin-left: 30px;
+}
+.txt-box ol {
+  margin-bottom: 30px;
+}
+.txt-box ol li {
+  line-height: 1.8;
+  font-size: 17px;
+  list-style-type: decimal;
   margin-left: 30px;
 }
 
@@ -833,7 +842,7 @@ main .panel-works .works-list .work .work-txt .work-info-detail .inner {
 main .panel-works .works-list .work .work-txt .work-info-detail .inner h4 {
   padding-top: 3px;
   font-size: 17px;
-  width: 110px;
+  width: 105px;
 }
 main .panel-works .works-list .work .work-txt .work-info-detail .inner ul {
   flex: 1;
